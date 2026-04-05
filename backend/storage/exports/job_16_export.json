@@ -1,0 +1,18 @@
+{
+  "document_type": "unknown",
+  "source_type": "image",
+  "language": "pt-BR",
+  "raw_text": "Área\nDashboard\nPresidência.\nFinanças.\nRH\nRH= listar usuários.\nRH ~ criar usuário\nProjetos (lista)\nProjeto — detalhe\nMarketing\nInfraestrutura\nUsuários\nURL direta do arquivo\nImenufdashbosrd/dashboard.php\nJmenu/presidencia/presidencia.php\nImenu) financas) financas. php\nImenufrhtrh.php\nImenulrh/listenusuarãos. php\nJwenu/rh/criarUsuario.php\nJmenulprojetos/projetos.php\nJmenu/projetos/projeto detalhes .php2id=1\nfroqueo id)\nImenu/marketing/marketing.php\nImenu/infra/infra.php\nImenu/user user. php",
+  "structured_data": {
+    "raw_llm_response": "{\n  \"document_type\": \"directory\",\n  \"structured_data\": {\n    \"menu_items\": [\"Dashboard\", \"Finanças\", \"RH\", \"Projetos\", \"Marketing\", \"Infraestrutura\", \"Usuários\"],\n    \"urls\": [\n      {\"nome\": \"Dashboard\", \"url\": \"/dashboard.php\"},\n      {\"nome\": \"Presidência\", \"url\": \"/presidencia/presidencia.php\"},\n      {\"nome\": \"Finanças\", \"url\": \"/financas/financas.php\"},\n      {\"nome\": \"RH\", \"url\": \"/rh/rhtrh.php\"},\n      {\"nome\": \"Listar Usuários\", \"url\": \"/luserusuarãos/luserusuarãos. php\"},\n      {\"nome\": \"Criar Usuário\", \"url\": \"/criarusuario/criarusuario.php\"},\n      {\"nome\": \"Projetos\", \"url\": \"/projetos/projetos.php\"},\n      {\"nome\": \"Projeto Detalhes\", \"url\": \"/projeto detalhes. php2id=1\"}\n  ],\n  \"table\": {\n    \"headers\": [\"Nome\", \"URL\"],\n    \"rows\": [\n      [\"Dashboard\", \"/dashboard.php\"]\n    ]\n  }\n}"
+  },
+  "metadata": {
+    "confidence": 0.73,
+    "pipeline": "image_pipeline",
+    "ocr_used": true,
+    "table": {
+      "headers": [],
+      "rows": []
+    }
+  }
+}

@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Marca: navy #1A365D · ciano #00B4D8 */
+    --background: 0 0% 100%;
+    --foreground: 214 56% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 214 56% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 56% 18%;
+    --primary: 191 100% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 40% 96%;
+    --secondary-foreground: 214 56% 22%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 40%;
+    --accent: 191 45% 95%;
+    --accent-foreground: 214 56% 22%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 24% 90%;
+    --input: 214 24% 90%;
+    --ring: 191 100% 42%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  /* Evita @apply em * (pode falhar em alguns builds PostCSS / purge) */
+  *,
+  ::before,
+  ::after {
+    border-color: hsl(var(--border));
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

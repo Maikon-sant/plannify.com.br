@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document>
+  <document_type>contract</document_type>
+  <source_type>image</source_type>
+  <language>pt-BR</language>
+  <raw_text>Nome do Empreendedor(a):
+Nome do Projeto:
+CPF/CNPJ:
+E Vitor Hugo Voigt Navarro GESTTA 101 XXX.XXX-52
+Vértice — Ecossistema Digital para
+Welliton dos Santos Barboza | Gestão, Governança e Inteligência | 045.XXX.XXX-02
+8 Operacional
+82
+Yan Schneider
+AERA FLOW
+111. XXX.XXX-22</raw_text>
+  <structured_data>
+    <entrepreneurName>E Vitor Hugo Voigt Navarro</entrepreneurName>
+    <projectName>GESTTA 101 - Vértice — Ecossistema Digital para</projectName>
+    <CPF/CNPJ>XXX.XXX-52</CPF/CNPJ>
+    <executor>
+      <name>Welliton dos Santos Barboza</name>
+      <role>Gestão, Governança e Inteligência</role>
+    </executor>
+    <contactPerson>
+      <name>Yan Schneider</name>
+    </contactPerson>
+  </structured_data>
+  <metadata>
+    <confidence>0.75</confidence>
+    <pipeline>image_pipeline</pipeline>
+    <ocr_used>True</ocr_used>
+  </metadata>
+</document>

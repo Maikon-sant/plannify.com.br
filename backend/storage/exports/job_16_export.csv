@@ -1,0 +1,22 @@
+﻿raw_llm_response
+"{
+  ""document_type"": ""directory"",
+  ""structured_data"": {
+    ""menu_items"": [""Dashboard"", ""Finanças"", ""RH"", ""Projetos"", ""Marketing"", ""Infraestrutura"", ""Usuários""],
+    ""urls"": [
+      {""nome"": ""Dashboard"", ""url"": ""/dashboard.php""},
+      {""nome"": ""Presidência"", ""url"": ""/presidencia/presidencia.php""},
+      {""nome"": ""Finanças"", ""url"": ""/financas/financas.php""},
+      {""nome"": ""RH"", ""url"": ""/rh/rhtrh.php""},
+      {""nome"": ""Listar Usuários"", ""url"": ""/luserusuarãos/luserusuarãos. php""},
+      {""nome"": ""Criar Usuário"", ""url"": ""/criarusuario/criarusuario.php""},
+      {""nome"": ""Projetos"", ""url"": ""/projetos/projetos.php""},
+      {""nome"": ""Projeto Detalhes"", ""url"": ""/projeto detalhes. php2id=1""}
+  ],
+  ""table"": {
+    ""headers"": [""Nome"", ""URL""],
+    ""rows"": [
+      [""Dashboard"", ""/dashboard.php""]
+    ]
+  }
+}"

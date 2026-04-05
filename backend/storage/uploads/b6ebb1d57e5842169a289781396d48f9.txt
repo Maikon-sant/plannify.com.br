@@ -1,0 +1,8 @@
+A tabela principal do F8 é vendas_vendedor. É dela que vêm os registros do relatório.
+O tipo do registro vem de ven.tipo. Então é esse campo que separa “Novo Cliente”, “Cancelamento”, “Alteração”, etc.
+A data usada no filtro é ven.datahora, filtrada por dbo.anomes(ven.datahora). Então a base do mês/ano é essa coluna.
+O vínculo com o cliente é ven.codigocliente = cli.codigo. Então o campo que liga com CLIENTES já está identificado.
+A empresa vem de ven.codigoempresa = emp.id. Então a empresa do F8 não precisa nascer de CLIENTES, ela já vem do próprio lançamento.
+O vendedor vem de ven.vendedor = usu.usuario.
+Alteração de plano tem detalhe próprio na tabela vendas_vendedor_alteracao_plano, ligada por vendas_vendedor_id. Isso ajuda a entender as alterações positivas.
+

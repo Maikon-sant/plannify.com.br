@@ -1,0 +1,30 @@
+{
+  "document_type": "receipt",
+  "source_type": "image",
+  "language": "pt-BR",
+  "raw_text": "Nome do Empreendedor(a):\nNome do Projeto:\nCPF/CNPJ:\nE Vitor Hugo Voigt Navarro GESTTA 101 XXX.XXX-52\nVértice — Ecossistema Digital para\nWelliton dos Santos Barboza | Gestão, Governança e Inteligência | 045.XXX.XXX-02\n8 Operacional\n82\nYan Schneider\nAERA FLOW\n111. XXX.XXX-22",
+  "structured_data": {
+    "nome_do_empreendedor": "E Vitor Hugo Voigt Navarro GESTTA 101 XXX.XXX-52",
+    "nome_do_projeto": "Vértice — Ecossistema Digital para",
+    "cpf_cnpj": "045.XXX.XXX-02"
+  },
+  "metadata": {
+    "confidence": 0.73,
+    "pipeline": "image_pipeline",
+    "ocr_used": true,
+    "table": {
+      "headers": [
+        "Nome",
+        "CPF/CNPJ",
+        "Função"
+      ],
+      "rows": [
+        [
+          "Welliton dos Santos Barboza",
+          "111. XXX.XXX-22",
+          "Gestão, Governança e Inteligência"
+        ]
+      ]
+    }
+  }
+}

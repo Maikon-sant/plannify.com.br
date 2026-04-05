@@ -1,0 +1,22 @@
+﻿raw_llm_response
+"{
+""document_type"": ""regulamento"",
+""structured_data"": {
+  ""chapas"": ""Chapa A e Chapa B"",
+  ""debatedores"": ""três (3) debatedores por chapa""
+},
+""table"": {
+  ""headers"": [""Momento"", ""Tempo"", ""Descrição""],
+  ""rows"": [
+    [""1 min"", ""Resposta da Chapa A"", ""Bloco 1 — Debate entre Chapas""],
+    [""2 min"", ""Resposta da Chapa B"", ""Bloco 1 — Debate entre Chapas""],
+    [""1 min"", ""Réplica"", ""Bloco 3 — Confronto Direto""],
+    [""1 min"", ""Tréplica"", ""Bloco 3 — Confronto Direto""],
+    [""1 min"", ""Leitura da pergunta"", ""Bloco 4 — Perguntas do Público""],
+    [""2 min"", ""Resposta da Chapa A"", ""Bloco 4 — Perguntas do Público""],
+    [""2 min"", ""Resposta da Chapa B"", ""Bloco 4 — Perguntas do Público""],
+    [""1 min"", ""Complemento opcional (chapa que respondeu primeiro)"", ""Bloco 4 — Perguntas do Público""],
+    [""3 min 30 seg"", ""Considerações da Chapa B"", ""Bloco 5 — Considerações Finais""],
+    [""3 min 30 seg"", ""Considerações da Chapa A"", ""Bloco 5 — Considerações Finais""]
+  ]
+}"
